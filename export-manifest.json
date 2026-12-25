@@ -99,7 +99,7 @@
       "sourcePath": ".template/agent-rules.yaml",
       "sourceRevision": null,
       "sourceSha256": "3ad8016201968c13aa9d38a135fac596afb63befa499ce7af148977c6e33a997",
-      "sha256": "3ad8016201968c13aa9d38a135fac596afb63befa499ce7af148977c6e33a997",
+      "sha256": "aefa12b5afa68451b38d64e7e1b4dad16496fc2c65e7d3b14dd1e07dc6ab1955",
       "size": 15057,
       "transformation": "Exact current canonical source bytes; source base is historical only",
       "role": "required",
@@ -108,7 +108,8 @@
         "sourceRevision": "ec57688e48f8ad12e60785173956d50386fee6b8",
         "sourceSha256": "a991fa542005132cb49ee0a6a4f2c4588881d0977b0c9f97197929843fcb59f5"
       },
-      "sourceBaseRevision": "ec57688e48f8ad12e60785173956d50386fee6b8"
+      "sourceBaseRevision": "ec57688e48f8ad12e60785173956d50386fee6b8",
+      "publicReleaseAdaptation": "Owner-authorized release metadata; origin hashes remain qualified provenance, not current public source pins."
     },
     {
       "path": ".template/scripts/sync-downstream.sh",
@@ -1062,7 +1063,7 @@
       "sourcePath": "PROJECT-INTERNAL/WORK-ORDERS/registry.json",
       "sourceRevision": null,
       "sourceSha256": "b9e74d4709926d59c23702c3c2cf353f2e2ddc9bd7153a3c03b01dbc4b3d316c",
-      "sha256": "d1dbefa8f32f24e58a8660a62ccbd305f3e786ba3c3e3e69c71c3e9914ac3b52",
+      "sha256": "861902036e4d8580250ccc980d4b13b6de11922b91f205bf1b4e7f39cc93bd46",
       "size": 641,
       "transformation": "Blank unexecuted scaffold; private terminal history excluded; metadata vocabulary aligned and no executed effects claimed",
       "role": "required",
@@ -1071,7 +1072,8 @@
         "sourceRevision": "d118cd135bf96faa414ed1ce70d5fb60e1571e96",
         "sourceSha256": "804174387aac441e81dfdf306ce2dde9a11fe29d5cc1f9017ca7eebada6447ec"
       },
-      "sourceBaseRevision": "ec57688e48f8ad12e60785173956d50386fee6b8"
+      "sourceBaseRevision": "ec57688e48f8ad12e60785173956d50386fee6b8",
+      "publicReleaseAdaptation": "Owner-authorized release metadata; origin hashes remain qualified provenance, not current public source pins."
     },
     {
       "path": "PROJECT-INTERNAL/WORK-ORDERS/work-order-template.md",
@@ -1094,7 +1096,7 @@
       "sourcePath": "README.md",
       "sourceRevision": null,
       "sourceSha256": "f239b46de7029f7946268a2fbc3581a07291e6c4cec8b86077e091dca9ed2591",
-      "sha256": "222b911823d48cd0b612d8ac7cc4322aa634fecc51779340fa497e836dd0ad91",
+      "sha256": "167291a89f04cf5a2d1762da1b6791cd744fc33178c5520d18301fa23224bff7",
       "size": 7026,
       "transformation": "Public package wrapper with independent release identity, logo and reviewed index/site links; current canonical README source retained in README.source.md; Owner-authorized release metadata or substantive release-review correction; local upstream hashes remain qualified provenance, not current public source pins.; owner-authorized HOW TO USE adoption documentation; historical source provenance retained",
       "role": "required",
@@ -1143,7 +1145,7 @@
       "sourcePath": "VERSION",
       "sourceRevision": null,
       "sourceSha256": "44e161e4495cac2cf7858043e9e6418e9579f0ddcfae826f9a372622968ce066",
-      "sha256": "44e161e4495cac2cf7858043e9e6418e9579f0ddcfae826f9a372622968ce066",
+      "sha256": "9fd28642d3aca191e5c7fc2383cfd6fabb2aac8743f029dabb8989ac584e31bc",
       "size": 6,
       "transformation": "Exact current canonical source bytes; source base is historical only",
       "role": "required",
@@ -1152,7 +1154,8 @@
         "sourceRevision": "ec57688e48f8ad12e60785173956d50386fee6b8",
         "sourceSha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
       },
-      "sourceBaseRevision": "ec57688e48f8ad12e60785173956d50386fee6b8"
+      "sourceBaseRevision": "ec57688e48f8ad12e60785173956d50386fee6b8",
+      "publicReleaseAdaptation": "Owner-authorized release metadata; origin hashes remain qualified provenance, not current public source pins."
     },
     {
       "path": "assets/brand/logo-black.svg",
@@ -1424,8 +1427,8 @@
       "sourceSha256": "90a904fd9d06d189b3b3c52b226f12c79f1d611fd2d5d36689627ecc22bf5104",
       "transformation": "Exact current canonical source bytes; local uncommitted candidate, not historical HEAD; Owner-authorized release metadata or substantive release-review correction; local upstream hashes remain qualified provenance, not current public source pins.",
       "role": "required",
-      "sha256": "4a5bcb43f6493cc173ec61b031543d844030b23727df3c23fa7dee0602120bf5",
-      "size": 508,
+      "sha256": "1cf37a8325c6123c3f73787d5f90c8b5b18aa858232cb71850b7ba4aa2854729",
+      "size": 637,
       "publicReleaseAdaptation": "Owner-authorized release metadata or substantive release-review correction; local upstream hashes remain qualified provenance, not current public source pins."
     },
     {
@@ -1525,8 +1528,9 @@
   "releaseIdentity": {
     "schemaVersion": 1,
     "templateName": "MDAAI 1.0",
-    "releaseVersion": "1.0.1",
+    "releaseVersion": "1.0.2",
     "releaseStatus": "RELEASE",
+    "installCommand": "git clone --depth 1 --branch v1.0.2 https://github.com/Eris-Margeta/mdaai-template-1.git mdaai-template-1",
     "protocolVersion": null,
     "constitutionRevision": "1.8",
     "origin": {
